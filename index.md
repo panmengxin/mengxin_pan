@@ -34,6 +34,8 @@ excerpt: "Mengxin Pan is an Assistant Professor at Simon Fraser University and d
 
 <p>More details can be found in <a href="{{ '/research/' | relative_url }}">Research</a>, <a href="{{ '/publications/' | relative_url }}">Publications</a>, <a href="{{ '/teaching/' | relative_url }}">Teaching</a> and <a href="{{ '/people/' | relative_url }}">People</a>.</p>
 
+<p class="research-note"><strong>New open dataset:</strong> The <a href="{{ '/data/#panlu-global' | relative_url }}">PanLu Global Atmospheric River Catalogue</a> covers <strong>1940&ndash;2025 at 0.25&deg; and 6-hourly resolution</strong>. AR masks, tracked event IDs, Python code and static inputs are available on <a href="https://doi.org/10.5281/zenodo.24423981">Zenodo</a>.</p>
+
 <p class="research-note">I am seeking <strong>Master's, Ph.D. students and UG students</strong> to join the Climate and Weather Extremes Lab. Both Master's and Ph.D. students receive comprehensive funding covering tuition and living expenses in Vancouver, Canada. If you are interested, feel free to email me with your CV and introductions.</p>
 
 </div>
